@@ -83,3 +83,9 @@ flowchart LR
 | **Base de Datos** | Supabase (PostgreSQL + RLS + Storage) | Inventario transaccional, CRM/Mini-ERP, leads y activos |
 | **IA Multimodal** | Gemini API + Cloudflare Workers AI | Razonamiento contextual, visión, STT/TTS y analítica |
 | **Pruebas** | Node.js Test Runner (`node --test`) | Suite automatizada de regresión sobre flujos y seguridad |
+
+---
+
+<div align="center">
+  <sub>Arquitectura e ingeniería de software desarrollada por <strong>DP Studio</strong></sub>
+</div>
